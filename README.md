@@ -4,9 +4,7 @@ Data science and AI engineering applied to strategic and economic intelligence, 
  
 Evaluation Strategist at the European Space Agency · Paris
  
----
- 
-## Current work
+## Building
  
 **ΤΑΛΩΝ**
  
